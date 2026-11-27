@@ -1,0 +1,41 @@
+# Byte-compiled / optimized / MicroPython binaries
+__pycache__/
+*.py[cod]
+*$py.class
+*.mpy
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python Tools & Caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Operating System & Editors
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.vscode/
+.idea/
+.thonny/
+*.swp
+*.swo
+*~
+*.bak
+
+# Logs & Runtime Dumps
+*.log
+log/
+logs/
+
+# Local Vendor Temporary Files (prevent accidental commit of proprietary files)
+stock-hybrid-patch/rc_main.py
+rc_config
